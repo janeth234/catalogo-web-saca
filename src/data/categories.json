@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ferreteria",
+    "nombre": "Ferretería y Herramientas",
+    "slug": "ferreteria",
+    "descripcion": "Herramientas manuales, eléctricas, cerrajería, fijaciones y tornillería de alta resistencia.",
+    "icono": "Hammer",
+    "imagen": "/categories/images%20(1).jpg",
+    "contadorProductos": 8
+  },
+  {
+    "id": "iluminacion",
+    "nombre": "Iluminación LED e Industrial",
+    "slug": "iluminacion",
+    "descripcion": "Reflectores de exterior, paneles LED de oficina, tubos T8 y campanas para almacenes.",
+    "icono": "Lightbulb",
+    "imagen": "/categories/images%20(3).jpg",
+    "contadorProductos": 7
+  },
+  {
+    "id": "electricos",
+    "nombre": "Artículos y Materiales Eléctricos",
+    "slug": "electricos",
+    "descripcion": "Cables normados INDECO, llaves térmicas Bticino, tomacorrientes y cajas de paso.",
+    "icono": "Zap",
+    "imagen": "/categories/images%20(5).jpg",
+    "contadorProductos": 8
+  },
+  {
+    "id": "adhesivos",
+    "nombre": "Adhesivos, Cintas y Selladores",
+    "slug": "adhesivos",
+    "descripcion": "Siliconas estructurales Sika, cintas de embalaje y aislantes 3M, pegamentos de contacto.",
+    "icono": "Layers",
+    "imagen": "/categories/adecivos%20y%20cintas.png",
+    "contadorProductos": 7
+  },
+  {
+    "id": "escolar",
+    "nombre": "Campaña Escolar y Oficina",
+    "slug": "escolar",
+    "descripcion": "Cuadernos por mayor, témperas, archivadores, tijeras y útiles escolares Artesco.",
+    "icono": "BookOpen",
+    "imagen": "/categories/campa%C3%B1a%20escolar.png?v=2",
+    "contadorProductos": 6
+  },
+  {
+    "id": "seguridad",
+    "nombre": "Seguridad Industrial y EPP",
+    "slug": "seguridad",
+    "descripcion": "Cascos de protección, lentes de seguridad 3M, guantes de nitrilo y arneses normados.",
+    "icono": "ShieldCheck",
+    "imagen": "/categories/seguridad%20industrial%20epp.png",
+    "contadorProductos": 6
+  }
+]

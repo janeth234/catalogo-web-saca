@@ -1,0 +1,955 @@
+[
+  {
+    "id": "prod-01",
+    "sku": "TRU-7821",
+    "nombre": "Juego de Llaves Combinadas 14 Piezas Milimétricas Truper",
+    "descripcion": "Juego profesional de llaves combinadas forjadas en acero al cromo vanadio. Acabado pulido espejo para máxima resistencia a la corrosión y uso en talleres mecánicos e industriales.",
+    "categoria": "ferreteria",
+    "marca": "Truper",
+    "precio": 89.90,
+    "precioMayorista": 74.50,
+    "precioAnterior": 105.00,
+    "stock": 45,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1581783342308-f792dbdd27c5?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": true,
+    "etiquetas": ["destacado", "mas-vendido"],
+    "especificaciones": {
+      "Material": "Acero Cromo Vanadio",
+      "Piezas": "14 piezas (8 a 24 mm)",
+      "Acabado": "Pulido espejo anticorrosivo",
+      "Garantía": "1 año directo de fábrica",
+      "Empaque": "Estuche organizador de lona"
+    }
+  },
+  {
+    "id": "prod-02",
+    "sku": "STA-4412",
+    "nombre": "Martillo de Uña Curva 16oz Mango de Fibra de Vidrio Stanley",
+    "descripcion": "Martillo ergonómico con cabeza de acero templado y mango de fibra de vidrio de alta absorción de impactos. Ideal para carpintería, cerrajería y construcción civil.",
+    "categoria": "ferreteria",
+    "marca": "Stanley",
+    "precio": 38.50,
+    "precioMayorista": 29.90,
+    "precioAnterior": null,
+    "stock": 120,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1586864387789-628af9feed72?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["nuevo"],
+    "especificaciones": {
+      "Peso de la cabeza": "16 oz (454 g)",
+      "Material del mango": "Fibra de vidrio con grip antideslizante",
+      "Tipo de uña": "Curva para extracción de clavos",
+      "Norma": "ANSI B173.1"
+    }
+  },
+  {
+    "id": "prod-03",
+    "sku": "TRU-9901",
+    "nombre": "Taladro Percutor Inalámbrico Industrial Brushless 20V Max con 2 Baterías de Litio 4.0Ah, Maletín Reforzado y Set de 100 Accesorios Multifunción",
+    "descripcion": "Taladro percutor de alta gama con motor sin carbones (Brushless) para un rendimiento 50% superior. Incluye doble batería de litio de alta duración, cargador rápido y maletín plástico de uso rudo.",
+    "categoria": "ferreteria",
+    "marca": "Truper",
+    "precio": 459.00,
+    "precioMayorista": 389.00,
+    "precioAnterior": 520.00,
+    "stock": 18,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": true,
+    "etiquetas": ["destacado", "oferta"],
+    "especificaciones": {
+      "Voltaje": "20V Máx",
+      "Mandril": "1/2 pulgada (13 mm) metálico",
+      "Torque Máximo": "65 Nm con 21 posiciones",
+      "Baterías": "2 x Litio-Ion 4.0 Ah",
+      "Velocidad": "0-450 / 0-1,800 RPM"
+    }
+  },
+  {
+    "id": "prod-04",
+    "sku": "STA-1290",
+    "nombre": "Huincha Métrica Powerlock 8 metros / 26 pies Stanley",
+    "descripcion": "Cinta métrica clásica de alta durabilidad con hoja recubierta en Mylar que rinde hasta 10 veces más que las hojas lacadas tradicionales. Caja metálica resistente a caídas.",
+    "categoria": "ferreteria",
+    "marca": "Stanley",
+    "precio": 29.00,
+    "precioMayorista": 22.50,
+    "precioAnterior": null,
+    "stock": 80,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1508873535684-277a3cbcc4e8?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["mas-vendido"],
+    "especificaciones": {
+      "Longitud": "8 metros / 26 pies",
+      "Ancho de cinta": "25 mm (1 pulgada)",
+      "Recubrimiento": "Película de Mylar protectora",
+      "Gancho": "Tru-Zero para mediciones internas y externas precisas"
+    }
+  },
+  {
+    "id": "prod-05",
+    "sku": "TRU-3320",
+    "nombre": "Arco de Sierra Tubular Profesional 12 Pulgadas Truper",
+    "descripcion": "Estructura de acero tubular para alta tensión de hoja (hasta 30,000 PSI). Mango ergonómico de aluminio con recubrimiento de goma para corte recto o a 45 grados.",
+    "categoria": "ferreteria",
+    "marca": "Truper",
+    "precio": 32.00,
+    "precioMayorista": 25.00,
+    "precioAnterior": null,
+    "stock": 60,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1581783342308-f792dbdd27c5?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": [],
+    "especificaciones": {
+      "Largo de hoja": "12 pulgadas (300 mm)",
+      "Posición de corte": "90° y 45°",
+      "Material": "Tubo de acero con mango de aluminio"
+    }
+  },
+  {
+    "id": "prod-06",
+    "sku": "STA-8821",
+    "nombre": "Juego de Destornilladores CushionGrip 6 Piezas Stanley",
+    "descripcion": "Juego de desarmadores planos y Phillips con puntas magnetizadas y mangos texturizados que ofrecen máximo par de apriete sin deslizamiento.",
+    "categoria": "ferreteria",
+    "marca": "Stanley",
+    "precio": 36.90,
+    "precioMayorista": 28.50,
+    "precioAnterior": null,
+    "stock": 95,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["nuevo"],
+    "especificaciones": {
+      "Contenido": "3 Planos + 3 Phillips",
+      "Varilla": "Acero Cromo Vanadio",
+      "Punta": "Magnetizada color negro fosfatado"
+    }
+  },
+  {
+    "id": "prod-07",
+    "sku": "TRU-1125",
+    "nombre": "Alicate Universal de Presión 10 Pulgadas Mordaza Curva Truper",
+    "descripcion": "Alicate de presión con palanca de liberación rápida recubierta y tornillo de ajuste moleteado. Dientes endurecidos por inducción para agarre seguro.",
+    "categoria": "ferreteria",
+    "marca": "Truper",
+    "precio": 31.50,
+    "precioMayorista": 24.00,
+    "precioAnterior": null,
+    "stock": 50,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1581783342308-f792dbdd27c5?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": [],
+    "especificaciones": {
+      "Longitud": "10 pulgadas (250 mm)",
+      "Tipo mordaza": "Curva con corta alambre integrado",
+      "Material": "Acero al carbono forjado"
+    }
+  },
+  {
+    "id": "prod-08",
+    "sku": "PHI-5520",
+    "nombre": "Reflector LED Solar 200W IP66 Philips Essential SmartBright",
+    "descripcion": "Reflector solar autónomo de alto brillo con panel policristalino separado y control remoto. Batería de fosfato de hierro y litio (LiFePO4) de larga vida útil.",
+    "categoria": "iluminacion",
+    "marca": "Philips",
+    "precio": 149.90,
+    "precioMayorista": 119.00,
+    "precioAnterior": 219.00,
+    "stock": 35,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1565814636199-ae8133055c1c?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": true,
+    "etiquetas": ["destacado", "oferta"],
+    "especificaciones": {
+      "Potencia LED": "200 Watts equivalentes",
+      "Flujo Luminoso": "20,000 lúmenes",
+      "Temperatura de Color": "6500K (Luz Blanca Fría)",
+      "Protección": "IP66 apto para intemperie y lluvia extrema",
+      "Autonomía": "Hasta 12 horas continuas"
+    }
+  },
+  {
+    "id": "prod-09",
+    "sku": "PHI-1002",
+    "nombre": "Foco LED Bulbo 12W E27 Pack x 10 Unidades Philips",
+    "descripcion": "Pack mayorista de focos LED ahorradores de energía con rosca estándar E27. Luz brillante, sin parpadeos y con vida útil de 15,000 horas.",
+    "categoria": "iluminacion",
+    "marca": "Philips",
+    "precio": 58.00,
+    "precioMayorista": 46.00,
+    "precioAnterior": null,
+    "stock": 200,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["mas-vendido"],
+    "especificaciones": {
+      "Potencia individual": "12W (equivale a 85W incandescente)",
+      "Base": "E27 estándar",
+      "Tensión": "220V - 60Hz",
+      "Color de Luz": "6500K Luz Fría o 3000K Cálida",
+      "Presentación": "Caja x 10 unidades"
+    }
+  },
+  {
+    "id": "prod-10",
+    "sku": "PHI-3310",
+    "nombre": "Panel LED Empotrable 60x60cm 40W 6500K Philips",
+    "descripcion": "Luminaria ultraplana para cielo raso suspendido en oficinas y locales comerciales. Luz homogénea de alto confort visual con difusor opalizado.",
+    "categoria": "iluminacion",
+    "marca": "Philips",
+    "precio": 75.00,
+    "precioMayorista": 61.50,
+    "precioAnterior": 89.00,
+    "stock": 40,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1565814636199-ae8133055c1c?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": [],
+    "especificaciones": {
+      "Dimensiones": "595 x 595 x 30 mm",
+      "Potencia": "40 Watts",
+      "Eficacia Lumínica": "100 lm/W",
+      "Driver": "Driver electrónico multivoltaje incluido"
+    }
+  },
+  {
+    "id": "prod-11",
+    "sku": "PHI-8920",
+    "nombre": "Campana LED Industrial HighBay 150W Philips UFO",
+    "descripcion": "Luminaria colgante tipo UFO para naves industriales, almacenes logísticos y canchas techadas. Cuerpo de aluminio inyectado para óptima disipación térmica.",
+    "categoria": "iluminacion",
+    "marca": "Philips",
+    "precio": 215.00,
+    "precioMayorista": 182.00,
+    "precioAnterior": null,
+    "stock": 25,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1565814636199-ae8133055c1c?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": true,
+    "etiquetas": ["destacado"],
+    "especificaciones": {
+      "Potencia": "150W",
+      "Flujo Lumínico": "19,500 Lúmenes",
+      "Índice de Protección": "IP65 / IK08",
+      "Vida Útil": "50,000 horas L70"
+    }
+  },
+  {
+    "id": "prod-12",
+    "sku": "PHI-4401",
+    "nombre": "Tubo LED T8 Vidrio 18W 120cm Conexión Un Extremo Philips",
+    "descripcion": "Tubo LED para reemplazo directo de tubos fluorescentes de 36W. Ahorro de hasta 60% de energía y encendido instantáneo sin balasto.",
+    "categoria": "iluminacion",
+    "marca": "Philips",
+    "precio": 12.50,
+    "precioMayorista": 9.20,
+    "precioAnterior": null,
+    "stock": 350,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["mas-vendido"],
+    "especificaciones": {
+      "Longitud": "1.20 metros (4 pies)",
+      "Potencia": "18W",
+      "Conexión": "Fase y neutro en un solo extremo",
+      "Casquillo": "G13 bi-pin"
+    }
+  },
+  {
+    "id": "prod-13",
+    "sku": "IND-1014",
+    "nombre": "Cable Eléctrico THW-90 14 AWG Rollo 100m Indeco Libre de Halógenos",
+    "descripcion": "Conductor de cobre electrolítico recocido con aislamiento termoplástico THW-90. Excelente resistencia al calor, humedad y sustancias químicas. Certificación NTP.",
+    "categoria": "electricos",
+    "marca": "Indeco",
+    "precio": 135.00,
+    "precioMayorista": 118.00,
+    "precioAnterior": 149.00,
+    "stock": 70,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b6?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": true,
+    "etiquetas": ["destacado", "oferta"],
+    "especificaciones": {
+      "Calibre": "14 AWG (2.5 mm²)",
+      "Longitud": "Rollo de 100 metros",
+      "Temperatura máx": "90°C en seco",
+      "Colores disponibles": "Rojo, Negro, Azul, Blanco, Verde",
+      "Norma Técnica": "NTP 370.252 / IEC 60227"
+    }
+  },
+  {
+    "id": "prod-14",
+    "sku": "BTI-2032",
+    "nombre": "Interruptor Termomagnético Riel DIN 2x32A Bticino Serie BTDIN",
+    "descripcion": "Disyuntor termomagnético bipolar de 32 amperios para protección contra sobrecargas y cortocircuitos en tableros eléctricos residenciales y comerciales.",
+    "categoria": "electricos",
+    "marca": "Bticino",
+    "precio": 44.50,
+    "precioMayorista": 36.00,
+    "precioAnterior": null,
+    "stock": 0,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b6?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": [],
+    "especificaciones": {
+      "Polos": "2P (Bipolar)",
+      "Corriente Nominal": "32 Amperios",
+      "Capacidad de Ruptura": "6 kA a 230/400V~",
+      "Montaje": "Riel DIN simétrico 35 mm"
+    }
+  },
+  {
+    "id": "prod-15",
+    "sku": "IND-1012",
+    "nombre": "Cable Eléctrico THW-90 12 AWG Rollo 100m Indeco",
+    "descripcion": "Cable de cobre suave de 4 mm² para circuitos de tomacorrientes e instalaciones de fuerza. Aislamiento antiflama y autoextinguible.",
+    "categoria": "electricos",
+    "marca": "Indeco",
+    "precio": 210.00,
+    "precioMayorista": 185.00,
+    "precioAnterior": null,
+    "stock": 85,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b6?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["mas-vendido"],
+    "especificaciones": {
+      "Calibre": "12 AWG (4.0 mm²)",
+      "Longitud": "100 metros continuos",
+      "Aislamiento": "PVC especial 90°C",
+      "Marca": "Indeco Original"
+    }
+  },
+  {
+    "id": "prod-16",
+    "sku": "BTI-7001",
+    "nombre": "Tomacorriente Doble con Puesta a Tierra Serie Matix Bticino",
+    "descripcion": "Placa completa con dos tomas de corriente 2P+T universales 16A 250V en acabado blanco marfil. Contactos de latón de alta presión.",
+    "categoria": "electricos",
+    "marca": "Bticino",
+    "precio": 18.90,
+    "precioMayorista": 14.80,
+    "precioAnterior": null,
+    "stock": 150,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b6?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["nuevo"],
+    "especificaciones": {
+      "Serie": "Matix Bticino",
+      "Capacidad": "16A - 250V~",
+      "Incluye": "Placa, soporte y dos módulos 2P+T",
+      "Material": "Tecnopolímero autoextinguible"
+    }
+  },
+  {
+    "id": "prod-17",
+    "sku": "3M-33PLUS",
+    "nombre": "Cinta Aislante Eléctrica Scotch Super 33+ Vinilo 3M Original",
+    "descripcion": "La cinta aislante eléctrica de referencia mundial. Vinilo de alta flexibilidad que no se despega con el calor ni se quiebra en frío (hasta 105°C).",
+    "categoria": "electricos",
+    "marca": "3M",
+    "precio": 16.50,
+    "precioMayorista": 12.90,
+    "precioAnterior": 21.00,
+    "stock": 300,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": true,
+    "etiquetas": ["destacado", "oferta", "mas-vendido"],
+    "especificaciones": {
+      "Dimensiones": "19 mm x 20 m (0.177 mm espesor)",
+      "Resistencia Dieléctrica": "1,150 V/mil",
+      "Rango de Temperatura": "-18°C a 105°C",
+      "Certificación": "UL 510 / CSA C22.2"
+    }
+  },
+  {
+    "id": "prod-18",
+    "sku": "BTI-5010",
+    "nombre": "Interruptor Diferencial ID 2x25A 30mA Bticino",
+    "descripcion": "Interruptor diferencial salvavidas de alta sensibilidad contra corrientes de fuga a tierra para protección personal contra electrocución.",
+    "categoria": "electricos",
+    "marca": "Bticino",
+    "precio": 92.00,
+    "precioMayorista": 78.00,
+    "precioAnterior": null,
+    "stock": 30,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b6?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": [],
+    "especificaciones": {
+      "Sensibilidad": "30 mA",
+      "Polos": "2P (Bipolar 25A)",
+      "Tensión Nominal": "230V AC",
+      "Clase": "AC"
+    }
+  },
+  {
+    "id": "prod-19",
+    "sku": "SIK-11FC",
+    "nombre": "Sellador y Adhesivo de Poliuretano Sikaflex-11 FC+ 300ml Sika",
+    "descripcion": "Adhesivo y sellador elástico monocomponente multiusos para juntas de dilatación, sellado de grietas y pegado de zócalos, perfiles y canaletas.",
+    "categoria": "adhesivos",
+    "marca": "Sika",
+    "precio": 28.50,
+    "precioMayorista": 22.80,
+    "precioAnterior": null,
+    "stock": 110,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": true,
+    "etiquetas": ["destacado", "mas-vendido"],
+    "especificaciones": {
+      "Base Química": "Poliuretano curado por humedad",
+      "Presentación": "Cartucho 300 ml",
+      "Colores": "Gris, Blanco, Negro",
+      "Capacidad de movimiento": "± 35%"
+    }
+  },
+  {
+    "id": "prod-20",
+    "sku": "3M-4910",
+    "nombre": "Cinta Doble Contacto VHB Transparente 4910 19mm x 33m 3M",
+    "descripcion": "Cinta de espuma acrílica de fijación ultra fuerte para unión invisible de vidrios, metales, acrílicos y plásticos sin necesidad de taladrar.",
+    "categoria": "adhesivos",
+    "marca": "3M",
+    "precio": 125.00,
+    "precioMayorista": 105.00,
+    "precioAnterior": 145.00,
+    "stock": 42,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["oferta"],
+    "especificaciones": {
+      "Medidas": "19 mm ancho x 33 metros largo",
+      "Espesor": "1.0 mm",
+      "Color": "100% Transparente",
+      "Tipo Adhesivo": "Acrílico espumado de alta resistencia"
+    }
+  },
+  {
+    "id": "prod-21",
+    "sku": "SIK-ANCL",
+    "nombre": "Anclaje Químico Epóxico Sika AnchorFix-1 Cartucho 300ml",
+    "descripcion": "Adhesivo de curado rápido de dos componentes a base de metacrilato para anclaje de pernos roscados y varillas de construcción en concreto.",
+    "categoria": "adhesivos",
+    "marca": "Sika",
+    "precio": 48.00,
+    "precioMayorista": 39.50,
+    "precioAnterior": null,
+    "stock": 55,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["nuevo"],
+    "especificaciones": {
+      "Capacidad": "300 ml",
+      "Tiempo de curado": "Rápido (20 min a 20°C)",
+      "Aplicación": "Pistola convencional de calafateo"
+    }
+  },
+  {
+    "id": "prod-22",
+    "sku": "3M-371T",
+    "nombre": "Cinta de Embalaje Transparente Scotch 371 48mm x 100m 3M Pack x 6",
+    "descripcion": "Pack de 6 rollos de cinta adhesiva de polipropileno para cerrado seguro de cajas de cartón corrugado y paquetes de exportación.",
+    "categoria": "adhesivos",
+    "marca": "3M",
+    "precio": 42.00,
+    "precioMayorista": 34.00,
+    "precioAnterior": null,
+    "stock": 90,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["mas-vendido"],
+    "especificaciones": {
+      "Medidas por rollo": "48 mm x 100 metros",
+      "Pack": "6 rollos empaquetados",
+      "Adhesivo": "Resina de caucho sintético Hot Melt"
+    }
+  },
+  {
+    "id": "prod-23",
+    "sku": "SIK-SILAC",
+    "nombre": "Silicona Acética Antihongos Sanisil 300ml Transparente Sika",
+    "descripcion": "Sellador monocomponente con fungicidas especiales para baños, cocinas, tinas y cabinas de ducha. Evita la formación de moho y hongos negros.",
+    "categoria": "adhesivos",
+    "marca": "Sika",
+    "precio": 19.50,
+    "precioMayorista": 15.20,
+    "precioAnterior": null,
+    "stock": 130,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": [],
+    "especificaciones": {
+      "Tipo": "Silicona acética elástica",
+      "Propiedad": "100% Antihongos grado sanitario",
+      "Contenido": "Cartucho 300 ml"
+    }
+  },
+  {
+    "id": "prod-24",
+    "sku": "ART-0100",
+    "nombre": "Cuaderno Espiral Universitario A4 Cuadriculado Artesco Pack x 10",
+    "descripcion": "Pack de 10 cuadernos espiralados con hojas bond de 75g y carátula plastificada resistente al agua. Cuadrícula nítida de 5 mm.",
+    "categoria": "escolar",
+    "marca": "Artesco",
+    "precio": 45.00,
+    "precioMayorista": 36.00,
+    "precioAnterior": 55.00,
+    "stock": 150,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1456735190829-bb75030ef758?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": true,
+    "etiquetas": ["destacado", "oferta", "mas-vendido"],
+    "especificaciones": {
+      "Formato": "A4 Universitario (100 hojas c/u)",
+      "Tipo de Hoja": "Bond 75 g/m² Cuadriculado",
+      "Espiral": "Metálico continuo doble anillo",
+      "Presentación": "Paquete sellado de 10 unidades"
+    }
+  },
+  {
+    "id": "prod-25",
+    "sku": "ART-0210",
+    "nombre": "Caja de Plumones Delgados Lavables 24 Colores Artesco",
+    "descripcion": "Estuche con 24 plumones de punta de fibra indeformable. Tinta no tóxica y fácilmente lavable de manos y prendas de vestir.",
+    "categoria": "escolar",
+    "marca": "Artesco",
+    "precio": 18.00,
+    "precioMayorista": 13.90,
+    "precioAnterior": null,
+    "stock": 210,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1456735190829-bb75030ef758?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["nuevo"],
+    "especificaciones": {
+      "Colores": "24 tonos vibrantes",
+      "Punta": "Fina cónica 2.0 mm",
+      "Seguridad": "Tapa ventilada y fórmula no tóxica"
+    }
+  },
+  {
+    "id": "prod-26",
+    "sku": "ART-0550",
+    "nombre": "Pegamento en Barra Gluestick 40g Artesco Caja x 12",
+    "descripcion": "Caja mayorista de pegamento adhesivo en barra para papel, cartón y fotografías. Aplicación uniforme, secado rápido y libre de solventes.",
+    "categoria": "escolar",
+    "marca": "Artesco",
+    "precio": 38.00,
+    "precioMayorista": 29.50,
+    "precioAnterior": null,
+    "stock": 180,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1456735190829-bb75030ef758?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["mas-vendido"],
+    "especificaciones": {
+      "Peso individual": "40 gramos",
+      "Contenido caja": "12 barras adhesivas",
+      "Composición": "PVP ecológico no tóxico"
+    }
+  },
+  {
+    "id": "prod-27",
+    "sku": "ART-0890",
+    "nombre": "Témperas Escolares 12 Colores 25ml con Pincel Artesco",
+    "descripcion": "Set escolar completo de témperas solubles en agua con pigmentos de alta intensidad y cobertura uniforme. Incluye pincel cerda suave.",
+    "categoria": "escolar",
+    "marca": "Artesco",
+    "precio": 14.50,
+    "precioMayorista": 10.80,
+    "precioAnterior": null,
+    "stock": 140,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1456735190829-bb75030ef758?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": [],
+    "especificaciones": {
+      "Potes": "12 colores surtidos x 25 ml",
+      "Accesorios": "Pincel de arte incluido",
+      "Lavabilidad": "Alta lavabilidad con agua tibia"
+    }
+  },
+  {
+    "id": "prod-28",
+    "sku": "TRU-5540",
+    "nombre": "Pistola de Silicona Caliente Industrial 100W Truper",
+    "descripcion": "Pistola eléctrica para barras de silicona gruesas de 1/2 pulgada. Calentador cerámico PTC para flujo constante de adhesivo termofusible.",
+    "categoria": "adhesivos",
+    "marca": "Truper",
+    "precio": 34.00,
+    "precioMayorista": 27.50,
+    "precioAnterior": null,
+    "stock": 0,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1581783342308-f792dbdd27c5?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": [],
+    "especificaciones": {
+      "Potencia": "100 Watts",
+      "Diámetro barra": "1/2 pulgada (11.2 mm)",
+      "Voltaje": "220 V - 60 Hz",
+      "Gatillo": "Ergonómico de 4 dedos"
+    }
+  },
+  {
+    "id": "prod-29",
+    "sku": "3M-VIRTUA",
+    "nombre": "Lentes de Seguridad 3M Virtua CCS Antiempañante Transparente",
+    "descripcion": "Gafas de protección ocular ultralivianas con recubrimiento Scotchgard antiempañante y antirrayadura. Filtran el 99.9% de los rayos UV.",
+    "categoria": "seguridad",
+    "marca": "3M",
+    "precio": 22.00,
+    "precioMayorista": 16.50,
+    "precioAnterior": 28.00,
+    "stock": 160,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1578873375969-d652758156cf?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": true,
+    "etiquetas": ["destacado", "oferta", "mas-vendido"],
+    "especificaciones": {
+      "Norma": "ANSI Z87.1-2015 / CSA Z94.3",
+      "Recubrimiento": "3M Scotchgard Anti-Fog",
+      "Protección UV": "99.9% UVA / UVB",
+      "Lente": "Policarbonato óptico transparente"
+    }
+  },
+  {
+    "id": "prod-30",
+    "sku": "3M-8210",
+    "nombre": "Respirador para Partículas N95 3M 8210 Caja x 20 Unidades",
+    "descripcion": "Mascarilla desechable con certificación N95 de NIOSH para protección contra partículas sólidas y líquidas sin aceite. Clip nasal ajustable con espuma.",
+    "categoria": "seguridad",
+    "marca": "3M",
+    "precio": 85.00,
+    "precioMayorista": 69.00,
+    "precioAnterior": null,
+    "stock": 90,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1578873375969-d652758156cf?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["mas-vendido"],
+    "especificaciones": {
+      "Certificación": "NIOSH N95 (95% de eficiencia)",
+      "Presentación": "Caja sellada de 20 mascarillas",
+      "Material": "Medio filtrante electrostático avanzado"
+    }
+  },
+  {
+    "id": "prod-31",
+    "sku": "TRU-CASCO",
+    "nombre": "Casco de Seguridad Industrial Tipo Jockey con Suspensión Truper",
+    "descripcion": "Casco dieléctrico de polietileno de alta densidad (HDPE) con suspensión de 4 puntos de ajuste tipo matraca. Ranuras universales para orejeras.",
+    "categoria": "seguridad",
+    "marca": "Truper",
+    "precio": 24.00,
+    "precioMayorista": 18.50,
+    "precioAnterior": null,
+    "stock": 115,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1578873375969-d652758156cf?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["nuevo"],
+    "especificaciones": {
+      "Norma": "ANSI/ISEA Z89.1 Clase E, G y C",
+      "Suspensión": "Ajuste tipo rachet/matraca de 4 puntos",
+      "Colores": "Blanco, Amarillo, Azul, Naranja, Rojo"
+    }
+  },
+  {
+    "id": "prod-32",
+    "sku": "3M-GUANTNIT",
+    "nombre": "Guantes de Nitrilo Verde para Protección Química Sol-Vex 3M",
+    "descripcion": "Guantes resistentes a solventes, ácidos, grasas e hidrocarburos. Interior flocado en algodón para mayor confort y absorción de sudor.",
+    "categoria": "seguridad",
+    "marca": "3M",
+    "precio": 19.90,
+    "precioMayorista": 15.00,
+    "precioAnterior": null,
+    "stock": 130,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1578873375969-d652758156cf?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": [],
+    "especificaciones": {
+      "Material": "Nitrilo de alto desempeño 15 mil",
+      "Longitud": "13 pulgadas (33 cm)",
+      "Norma": "EN 388 (4101X) / EN ISO 374"
+    }
+  },
+  {
+    "id": "prod-33",
+    "sku": "STA-TIZAS",
+    "nombre": "Tiralíneas con Tiza Azul 100g y Nivel de Burbuja Stanley",
+    "descripcion": "Juego de marcador de línea con cordel de algodón de alta resistencia de 30 metros, frasco de tiza en polvo azul y nivel de línea.",
+    "categoria": "ferreteria",
+    "marca": "Stanley",
+    "precio": 26.50,
+    "precioMayorista": 20.00,
+    "precioAnterior": null,
+    "stock": 48,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1508873535684-277a3cbcc4e8?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": [],
+    "especificaciones": {
+      "Largo del hilo": "30 metros (100 pies)",
+      "Capacidad tiza": "100 gramos de polvo azul",
+      "Relación de rebobinado": "3.5:1 para recogida rápida"
+    }
+  },
+  {
+    "id": "prod-34",
+    "sku": "IND-CONC",
+    "nombre": "Cable Concéntrico Antihurto 2x6 mm² Indeco Metro Lineal",
+    "descripcion": "Cable concéntrico de cobre para acometidas aéreas monofásicas desde la red de distribución eléctrica hacia el medidor domiciliario.",
+    "categoria": "electricos",
+    "marca": "Indeco",
+    "precio": 7.80,
+    "precioMayorista": 6.40,
+    "precioAnterior": null,
+    "stock": 500,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b6?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": [],
+    "especificaciones": {
+      "Sección": "2 x 6 mm²",
+      "Tensión": "0.6 / 1 kV",
+      "Norma": "NTP 370.050 / IEC 60502-1"
+    }
+  },
+  {
+    "id": "prod-35",
+    "sku": "ART-BORR",
+    "nombre": "Borrador Blanco Grande No Tóxico Artesco Caja x 20",
+    "descripcion": "Borrador de miga de pan suave que no rasga el papel ni deja manchas oscuras. Ideal para dibujo técnico y uso escolar intensivo.",
+    "categoria": "escolar",
+    "marca": "Artesco",
+    "precio": 22.00,
+    "precioMayorista": 17.50,
+    "precioAnterior": null,
+    "stock": 170,
+    "imagenes": [
+      "/products/imagen-inexistente-placeholder-test.jpg"
+    ],
+    "destacado": false,
+    "etiquetas": [],
+    "especificaciones": {
+      "Contenido": "Caja x 20 unidades",
+      "Fórmula": "Libre de látex y libre de ftalatos",
+      "Uso": "Lápiz grafito y colores"
+    }
+  },
+  {
+    "id": "prod-36",
+    "sku": "SIK-TOPSEAL",
+    "nombre": "Impermeabilizante Cementicio SikaTop Seal-107 Juego 25kg",
+    "descripcion": "Mortero bicomponente modificado con polímeros para impermeabilización de cisternas de agua potable, piscinas, sótanos y cimientos.",
+    "categoria": "adhesivos",
+    "marca": "Sika",
+    "precio": 88.00,
+    "precioMayorista": 74.00,
+    "precioAnterior": 99.00,
+    "stock": 35,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["oferta"],
+    "especificaciones": {
+      "Presentación": "Juego 25 kg (Parte A líquida 5kg + Parte B polvo 20kg)",
+      "Apto para agua potable": "Sí, no tóxico",
+      "Rendimiento": "Aprox. 2 kg/m² por capa de 1 mm"
+    }
+  },
+  {
+    "id": "prod-37",
+    "sku": "3M-TAPON",
+    "nombre": "Tapones Auditivos Reutilizables 3M 1270 con Cordón Caja x 50",
+    "descripcion": "Tapones de elastómero termoplástico con 3 aletas cónicas de sellado y cordón de poliéster para colgar al cuello.",
+    "categoria": "seguridad",
+    "marca": "3M",
+    "precio": 65.00,
+    "precioMayorista": 52.00,
+    "precioAnterior": null,
+    "stock": 80,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1578873375969-d652758156cf?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["mas-vendido"],
+    "especificaciones": {
+      "Atenuación NRR": "24 dB",
+      "Norma": "ANSI S3.19-1974",
+      "Presentación": "Caja dispensadora x 50 pares embolsados"
+    }
+  },
+  {
+    "id": "prod-38",
+    "sku": "PHI-HEX100",
+    "nombre": "Reflector LED Exterior 100W IP65 Philips Essential",
+    "descripcion": "Proyector LED compacto de alta eficiencia para iluminación de fachadas, jardines, carteles publicitarios y estacionamientos.",
+    "categoria": "iluminacion",
+    "marca": "Philips",
+    "precio": 89.00,
+    "precioMayorista": 72.00,
+    "precioAnterior": null,
+    "stock": 65,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1565814636199-ae8133055c1c?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["nuevo"],
+    "especificaciones": {
+      "Potencia": "100W",
+      "Flujo": "9,000 lúmenes",
+      "Vida útil": "30,000 horas",
+      "Protección": "IP65 resistente a chorros de agua"
+    }
+  },
+  {
+    "id": "prod-39",
+    "sku": "STA-TIJER",
+    "nombre": "Tijera de Aviación Corte Recto 10 Pulgadas Stanley FatMax",
+    "descripcion": "Tijera forjada en cromo molibdeno con filos dentados para cortar láminas de acero laminado en frío hasta calibre 18 (1.2 mm).",
+    "categoria": "ferreteria",
+    "marca": "Stanley",
+    "precio": 42.00,
+    "precioMayorista": 33.50,
+    "precioAnterior": null,
+    "stock": 55,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1581783342308-f792dbdd27c5?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": [],
+    "especificaciones": {
+      "Tipo de corte": "Recto y curvas amplias",
+      "Capacidad": "Acero frío hasta 1.2 mm / Inox hasta 0.7 mm",
+      "Grip": "Bimaterial antideslizante FatMax"
+    }
+  },
+  {
+    "id": "prod-40",
+    "sku": "ART-TIJESC",
+    "nombre": "Tijera Escolar Punta Roma 5 Pulgadas Artesco Blister x 12",
+    "descripcion": "Pack de 12 tijeras escolares seguras con hoja de acero inoxidable graduada en centímetros y punta roma para niños de inicial y primaria.",
+    "categoria": "escolar",
+    "marca": "Artesco",
+    "precio": 28.00,
+    "precioMayorista": 21.00,
+    "precioAnterior": null,
+    "stock": 190,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1456735190829-bb75030ef758?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": ["mas-vendido"],
+    "especificaciones": {
+      "Largo": "5 pulgadas (13 cm)",
+      "Punta": "Roma de seguridad",
+      "Presentación": "Tira / Blíster con 12 unidades en colores surtidos"
+    }
+  },
+  {
+    "id": "prod-41",
+    "sku": "BTI-CANAL",
+    "nombre": "Canaleta Blanca con Adhesivo 20x10mm Tira 2m Bticino Pack x 10",
+    "descripcion": "Pack de 10 tiras de canaleta plástica de superficie con cinta autoadhesiva de doble contacto de alta fijación para canalización de cables.",
+    "categoria": "electricos",
+    "marca": "Bticino",
+    "precio": 49.00,
+    "precioMayorista": 39.00,
+    "precioAnterior": null,
+    "stock": 75,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b6?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": false,
+    "etiquetas": [],
+    "especificaciones": {
+      "Medidas": "20 mm base x 10 mm altura x 2 metros largo",
+      "Pack": "10 tiras (20 metros lineales en total)",
+      "Material": "PVC rígido autoextinguible con filtro UV"
+    }
+  },
+  {
+    "id": "prod-42",
+    "sku": "3M-ARNES",
+    "nombre": "Arnés de Seguridad de Cuerpo Entero 4 Anillos 3M DBI-SALA",
+    "descripcion": "Arnés ergonómico para trabajos en altura y detención de caídas. 1 anillo dorsal, 1 esternal y 2 laterales de posicionamiento con indicador de impacto.",
+    "categoria": "seguridad",
+    "marca": "3M",
+    "precio": 235.00,
+    "precioMayorista": 198.00,
+    "precioAnterior": 280.00,
+    "stock": 22,
+    "imagenes": [
+      "https://images.unsplash.com/photo-1578873375969-d652758156cf?auto=format&fit=crop&w=600&q=80"
+    ],
+    "destacado": true,
+    "etiquetas": ["destacado", "oferta"],
+    "especificaciones": {
+      "Norma": "ANSI Z359.11 / OSHA 1926.502",
+      "Capacidad": "Hasta 140 kg (usuario + herramientas)",
+      "Anillos": "4 anillos en D de acero forjado cincado"
+    }
+  }
+]

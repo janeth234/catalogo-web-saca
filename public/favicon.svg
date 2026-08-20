@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Background circle -->
+  <circle cx="16" cy="16" r="15" fill="#0057BB"/>
+  <!-- Gear teeth simplified -->
+  <circle cx="16" cy="16" r="10" fill="#003366"/>
+  <circle cx="16" cy="16" r="6" fill="#A6A8AB"/>
+  <circle cx="16" cy="16" r="3" fill="#003366"/>
+  <!-- Top/Bottom teeth -->
+  <rect x="13" y="2" width="6" height="4" rx="1" fill="#A6A8AB"/>
+  <rect x="13" y="26" width="6" height="4" rx="1" fill="#A6A8AB"/>
+  <!-- Left/Right teeth -->
+  <rect x="2" y="13" width="4" height="6" rx="1" fill="#A6A8AB"/>
+  <rect x="26" y="13" width="4" height="6" rx="1" fill="#A6A8AB"/>
+</svg>
