@@ -6,16 +6,18 @@
     "descripcion": "Juego profesional de llaves combinadas forjadas en acero al cromo vanadio. Acabado pulido espejo para máxima resistencia a la corrosión y uso en talleres mecánicos e industriales.",
     "categoria": "ferreteria",
     "marca": "Truper",
-    "precio": 89.90,
-    "precioMayorista": 74.50,
-    "precioAnterior": 105.00,
+    "precio": 89.9,
+    "precioMayorista": 74.5,
+    "precioAnterior": 105,
     "stock": 45,
     "imagenes": [
-      "https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&w=600&q=80",
-      "https://images.unsplash.com/photo-1581783342308-f792dbdd27c5?auto=format&fit=crop&w=600&q=80"
+      "/products/juego%20de%20llaves%20combinadas%20de%2010pz.jpg"
     ],
     "destacado": true,
-    "etiquetas": ["destacado", "mas-vendido"],
+    "etiquetas": [
+      "destacado",
+      "mas-vendido"
+    ],
     "especificaciones": {
       "Material": "Acero Cromo Vanadio",
       "Piezas": "14 piezas (8 a 24 mm)",
@@ -31,15 +33,17 @@
     "descripcion": "Martillo ergonómico con cabeza de acero templado y mango de fibra de vidrio de alta absorción de impactos. Ideal para carpintería, cerrajería y construcción civil.",
     "categoria": "ferreteria",
     "marca": "Stanley",
-    "precio": 38.50,
-    "precioMayorista": 29.90,
+    "precio": 38.5,
+    "precioMayorista": 29.9,
     "precioAnterior": null,
     "stock": 120,
     "imagenes": [
-      "https://images.unsplash.com/photo-1586864387789-628af9feed72?auto=format&fit=crop&w=600&q=80"
+      "/products/martillo%20de%20u%C3%B1a%20curva%2010oz.jpg"
     ],
     "destacado": false,
-    "etiquetas": ["nuevo"],
+    "etiquetas": [
+      "nuevo"
+    ],
     "especificaciones": {
       "Peso de la cabeza": "16 oz (454 g)",
       "Material del mango": "Fibra de vidrio con grip antideslizante",
@@ -54,16 +58,18 @@
     "descripcion": "Taladro percutor de alta gama con motor sin carbones (Brushless) para un rendimiento 50% superior. Incluye doble batería de litio de alta duración, cargador rápido y maletín plástico de uso rudo.",
     "categoria": "ferreteria",
     "marca": "Truper",
-    "precio": 459.00,
-    "precioMayorista": 389.00,
-    "precioAnterior": 520.00,
+    "precio": 459,
+    "precioMayorista": 389,
+    "precioAnterior": 520,
     "stock": 18,
     "imagenes": [
-      "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=600&q=80",
-      "https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=600&q=80"
+      "/products/taladro%20percutor%20brushelss%2020v.jpg"
     ],
     "destacado": true,
-    "etiquetas": ["destacado", "oferta"],
+    "etiquetas": [
+      "destacado",
+      "oferta"
+    ],
     "especificaciones": {
       "Voltaje": "20V Máx",
       "Mandril": "1/2 pulgada (13 mm) metálico",
@@ -79,15 +85,17 @@
     "descripcion": "Cinta métrica clásica de alta durabilidad con hoja recubierta en Mylar que rinde hasta 10 veces más que las hojas lacadas tradicionales. Caja metálica resistente a caídas.",
     "categoria": "ferreteria",
     "marca": "Stanley",
-    "precio": 29.00,
-    "precioMayorista": 22.50,
+    "precio": 29,
+    "precioMayorista": 22.5,
     "precioAnterior": null,
     "stock": 80,
     "imagenes": [
-      "https://images.unsplash.com/photo-1508873535684-277a3cbcc4e8?auto=format&fit=crop&w=600&q=80"
+      "/products/huincha%20metrica%20powerlock%208%20metros.webp"
     ],
     "destacado": false,
-    "etiquetas": ["mas-vendido"],
+    "etiquetas": [
+      "mas-vendido"
+    ],
     "especificaciones": {
       "Longitud": "8 metros / 26 pies",
       "Ancho de cinta": "25 mm (1 pulgada)",
@@ -102,12 +110,12 @@
     "descripcion": "Estructura de acero tubular para alta tensión de hoja (hasta 30,000 PSI). Mango ergonómico de aluminio con recubrimiento de goma para corte recto o a 45 grados.",
     "categoria": "ferreteria",
     "marca": "Truper",
-    "precio": 32.00,
-    "precioMayorista": 25.00,
+    "precio": 32,
+    "precioMayorista": 25,
     "precioAnterior": null,
     "stock": 60,
     "imagenes": [
-      "https://images.unsplash.com/photo-1581783342308-f792dbdd27c5?auto=format&fit=crop&w=600&q=80"
+      "/products/arco%20de%20sierra%20tubular.png"
     ],
     "destacado": false,
     "etiquetas": [],
@@ -124,15 +132,17 @@
     "descripcion": "Juego de desarmadores planos y Phillips con puntas magnetizadas y mangos texturizados que ofrecen máximo par de apriete sin deslizamiento.",
     "categoria": "ferreteria",
     "marca": "Stanley",
-    "precio": 36.90,
-    "precioMayorista": 28.50,
+    "precio": 36.9,
+    "precioMayorista": 28.5,
     "precioAnterior": null,
     "stock": 95,
     "imagenes": [
-      "https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&w=600&q=80"
+      "/products/juego%20de%20destornilladores%20cushionGrip.jpg"
     ],
     "destacado": false,
-    "etiquetas": ["nuevo"],
+    "etiquetas": [
+      "nuevo"
+    ],
     "especificaciones": {
       "Contenido": "3 Planos + 3 Phillips",
       "Varilla": "Acero Cromo Vanadio",
@@ -146,12 +156,12 @@
     "descripcion": "Alicate de presión con palanca de liberación rápida recubierta y tornillo de ajuste moleteado. Dientes endurecidos por inducción para agarre seguro.",
     "categoria": "ferreteria",
     "marca": "Truper",
-    "precio": 31.50,
-    "precioMayorista": 24.00,
+    "precio": 31.5,
+    "precioMayorista": 24,
     "precioAnterior": null,
     "stock": 50,
     "imagenes": [
-      "https://images.unsplash.com/photo-1581783342308-f792dbdd27c5?auto=format&fit=crop&w=600&q=80"
+      "/products/alicate%20universal%20de%20presion%2010.jpg"
     ],
     "destacado": false,
     "etiquetas": [],
@@ -168,16 +178,18 @@
     "descripcion": "Reflector solar autónomo de alto brillo con panel policristalino separado y control remoto. Batería de fosfato de hierro y litio (LiFePO4) de larga vida útil.",
     "categoria": "iluminacion",
     "marca": "Philips",
-    "precio": 149.90,
-    "precioMayorista": 119.00,
-    "precioAnterior": 219.00,
+    "precio": 149.9,
+    "precioMayorista": 119,
+    "precioAnterior": 219,
     "stock": 35,
     "imagenes": [
-      "https://images.unsplash.com/photo-1565814636199-ae8133055c1c?auto=format&fit=crop&w=600&q=80",
-      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=600&q=80"
+      "/products/reflector%20philips.jpg"
     ],
     "destacado": true,
-    "etiquetas": ["destacado", "oferta"],
+    "etiquetas": [
+      "destacado",
+      "oferta"
+    ],
     "especificaciones": {
       "Potencia LED": "200 Watts equivalentes",
       "Flujo Luminoso": "20,000 lúmenes",
@@ -193,15 +205,17 @@
     "descripcion": "Pack mayorista de focos LED ahorradores de energía con rosca estándar E27. Luz brillante, sin parpadeos y con vida útil de 15,000 horas.",
     "categoria": "iluminacion",
     "marca": "Philips",
-    "precio": 58.00,
-    "precioMayorista": 46.00,
+    "precio": 58,
+    "precioMayorista": 46,
     "precioAnterior": null,
     "stock": 200,
     "imagenes": [
-      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=600&q=80"
+      "/products/foco%20led%2010%20uni.webp"
     ],
     "destacado": false,
-    "etiquetas": ["mas-vendido"],
+    "etiquetas": [
+      "mas-vendido"
+    ],
     "especificaciones": {
       "Potencia individual": "12W (equivale a 85W incandescente)",
       "Base": "E27 estándar",
@@ -217,12 +231,12 @@
     "descripcion": "Luminaria ultraplana para cielo raso suspendido en oficinas y locales comerciales. Luz homogénea de alto confort visual con difusor opalizado.",
     "categoria": "iluminacion",
     "marca": "Philips",
-    "precio": 75.00,
-    "precioMayorista": 61.50,
-    "precioAnterior": 89.00,
+    "precio": 75,
+    "precioMayorista": 61.5,
+    "precioAnterior": 89,
     "stock": 40,
     "imagenes": [
-      "https://images.unsplash.com/photo-1565814636199-ae8133055c1c?auto=format&fit=crop&w=600&q=80"
+      "/products/panel%20led%20philips.jpg"
     ],
     "destacado": false,
     "etiquetas": [],
@@ -240,15 +254,17 @@
     "descripcion": "Luminaria colgante tipo UFO para naves industriales, almacenes logísticos y canchas techadas. Cuerpo de aluminio inyectado para óptima disipación térmica.",
     "categoria": "iluminacion",
     "marca": "Philips",
-    "precio": 215.00,
-    "precioMayorista": 182.00,
+    "precio": 215,
+    "precioMayorista": 182,
     "precioAnterior": null,
     "stock": 25,
     "imagenes": [
-      "https://images.unsplash.com/photo-1565814636199-ae8133055c1c?auto=format&fit=crop&w=600&q=80"
+      "/products/campana%20led%20philips.jpg"
     ],
     "destacado": true,
-    "etiquetas": ["destacado"],
+    "etiquetas": [
+      "destacado"
+    ],
     "especificaciones": {
       "Potencia": "150W",
       "Flujo Lumínico": "19,500 Lúmenes",
@@ -263,15 +279,17 @@
     "descripcion": "Tubo LED para reemplazo directo de tubos fluorescentes de 36W. Ahorro de hasta 60% de energía y encendido instantáneo sin balasto.",
     "categoria": "iluminacion",
     "marca": "Philips",
-    "precio": 12.50,
-    "precioMayorista": 9.20,
+    "precio": 12.5,
+    "precioMayorista": 9.2,
     "precioAnterior": null,
     "stock": 350,
     "imagenes": [
-      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=600&q=80"
+      "/products/tubo%20led%20philips.jpg"
     ],
     "destacado": false,
-    "etiquetas": ["mas-vendido"],
+    "etiquetas": [
+      "mas-vendido"
+    ],
     "especificaciones": {
       "Longitud": "1.20 metros (4 pies)",
       "Potencia": "18W",
@@ -286,15 +304,18 @@
     "descripcion": "Conductor de cobre electrolítico recocido con aislamiento termoplástico THW-90. Excelente resistencia al calor, humedad y sustancias químicas. Certificación NTP.",
     "categoria": "electricos",
     "marca": "Indeco",
-    "precio": 135.00,
-    "precioMayorista": 118.00,
-    "precioAnterior": 149.00,
+    "precio": 135,
+    "precioMayorista": 118,
+    "precioAnterior": 149,
     "stock": 70,
     "imagenes": [
-      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b6?auto=format&fit=crop&w=600&q=80"
+      "/products/cable%20electrico%20thw-90.jpg"
     ],
     "destacado": true,
-    "etiquetas": ["destacado", "oferta"],
+    "etiquetas": [
+      "destacado",
+      "oferta"
+    ],
     "especificaciones": {
       "Calibre": "14 AWG (2.5 mm²)",
       "Longitud": "Rollo de 100 metros",
@@ -310,12 +331,12 @@
     "descripcion": "Disyuntor termomagnético bipolar de 32 amperios para protección contra sobrecargas y cortocircuitos en tableros eléctricos residenciales y comerciales.",
     "categoria": "electricos",
     "marca": "Bticino",
-    "precio": 44.50,
-    "precioMayorista": 36.00,
+    "precio": 44.5,
+    "precioMayorista": 36,
     "precioAnterior": null,
     "stock": 0,
     "imagenes": [
-      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b6?auto=format&fit=crop&w=600&q=80"
+      "/products/interruptor%20bticino.jpg"
     ],
     "destacado": false,
     "etiquetas": [],
@@ -333,15 +354,17 @@
     "descripcion": "Cable de cobre suave de 4 mm² para circuitos de tomacorrientes e instalaciones de fuerza. Aislamiento antiflama y autoextinguible.",
     "categoria": "electricos",
     "marca": "Indeco",
-    "precio": 210.00,
-    "precioMayorista": 185.00,
+    "precio": 210,
+    "precioMayorista": 185,
     "precioAnterior": null,
     "stock": 85,
     "imagenes": [
-      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b6?auto=format&fit=crop&w=600&q=80"
+      "/products/cable%20electricolo%20thw-90%2012awg.png"
     ],
     "destacado": false,
-    "etiquetas": ["mas-vendido"],
+    "etiquetas": [
+      "mas-vendido"
+    ],
     "especificaciones": {
       "Calibre": "12 AWG (4.0 mm²)",
       "Longitud": "100 metros continuos",
@@ -356,15 +379,17 @@
     "descripcion": "Placa completa con dos tomas de corriente 2P+T universales 16A 250V en acabado blanco marfil. Contactos de latón de alta presión.",
     "categoria": "electricos",
     "marca": "Bticino",
-    "precio": 18.90,
-    "precioMayorista": 14.80,
+    "precio": 18.9,
+    "precioMayorista": 14.8,
     "precioAnterior": null,
     "stock": 150,
     "imagenes": [
-      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b6?auto=format&fit=crop&w=600&q=80"
+      "/products/tomacorriente%20bticino.jpg"
     ],
     "destacado": false,
-    "etiquetas": ["nuevo"],
+    "etiquetas": [
+      "nuevo"
+    ],
     "especificaciones": {
       "Serie": "Matix Bticino",
       "Capacidad": "16A - 250V~",
@@ -379,15 +404,19 @@
     "descripcion": "La cinta aislante eléctrica de referencia mundial. Vinilo de alta flexibilidad que no se despega con el calor ni se quiebra en frío (hasta 105°C).",
     "categoria": "electricos",
     "marca": "3M",
-    "precio": 16.50,
-    "precioMayorista": 12.90,
-    "precioAnterior": 21.00,
+    "precio": 16.5,
+    "precioMayorista": 12.9,
+    "precioAnterior": 21,
     "stock": 300,
     "imagenes": [
-      "https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=600&q=80"
+      "/products/cinta%20aislante%203m.jpg"
     ],
     "destacado": true,
-    "etiquetas": ["destacado", "oferta", "mas-vendido"],
+    "etiquetas": [
+      "destacado",
+      "oferta",
+      "mas-vendido"
+    ],
     "especificaciones": {
       "Dimensiones": "19 mm x 20 m (0.177 mm espesor)",
       "Resistencia Dieléctrica": "1,150 V/mil",
@@ -402,12 +431,12 @@
     "descripcion": "Interruptor diferencial salvavidas de alta sensibilidad contra corrientes de fuga a tierra para protección personal contra electrocución.",
     "categoria": "electricos",
     "marca": "Bticino",
-    "precio": 92.00,
-    "precioMayorista": 78.00,
+    "precio": 92,
+    "precioMayorista": 78,
     "precioAnterior": null,
     "stock": 30,
     "imagenes": [
-      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b6?auto=format&fit=crop&w=600&q=80"
+      "/products/interruptor%20diferencial.jpg"
     ],
     "destacado": false,
     "etiquetas": [],
@@ -425,15 +454,18 @@
     "descripcion": "Adhesivo y sellador elástico monocomponente multiusos para juntas de dilatación, sellado de grietas y pegado de zócalos, perfiles y canaletas.",
     "categoria": "adhesivos",
     "marca": "Sika",
-    "precio": 28.50,
-    "precioMayorista": 22.80,
+    "precio": 28.5,
+    "precioMayorista": 22.8,
     "precioAnterior": null,
     "stock": 110,
     "imagenes": [
-      "https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=600&q=80"
+      "/products/sellador%20y%20adhesivo%20sika.jpg"
     ],
     "destacado": true,
-    "etiquetas": ["destacado", "mas-vendido"],
+    "etiquetas": [
+      "destacado",
+      "mas-vendido"
+    ],
     "especificaciones": {
       "Base Química": "Poliuretano curado por humedad",
       "Presentación": "Cartucho 300 ml",
@@ -448,15 +480,17 @@
     "descripcion": "Cinta de espuma acrílica de fijación ultra fuerte para unión invisible de vidrios, metales, acrílicos y plásticos sin necesidad de taladrar.",
     "categoria": "adhesivos",
     "marca": "3M",
-    "precio": 125.00,
-    "precioMayorista": 105.00,
-    "precioAnterior": 145.00,
+    "precio": 125,
+    "precioMayorista": 105,
+    "precioAnterior": 145,
     "stock": 42,
     "imagenes": [
-      "https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=600&q=80"
+      "/products/cinta%20doble%20contacto%203m.jpg"
     ],
     "destacado": false,
-    "etiquetas": ["oferta"],
+    "etiquetas": [
+      "oferta"
+    ],
     "especificaciones": {
       "Medidas": "19 mm ancho x 33 metros largo",
       "Espesor": "1.0 mm",
@@ -471,15 +505,17 @@
     "descripcion": "Adhesivo de curado rápido de dos componentes a base de metacrilato para anclaje de pernos roscados y varillas de construcción en concreto.",
     "categoria": "adhesivos",
     "marca": "Sika",
-    "precio": 48.00,
-    "precioMayorista": 39.50,
+    "precio": 48,
+    "precioMayorista": 39.5,
     "precioAnterior": null,
     "stock": 55,
     "imagenes": [
-      "https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=600&q=80"
+      "/products/anclaje%20quimico%20epoxico.jpg"
     ],
     "destacado": false,
-    "etiquetas": ["nuevo"],
+    "etiquetas": [
+      "nuevo"
+    ],
     "especificaciones": {
       "Capacidad": "300 ml",
       "Tiempo de curado": "Rápido (20 min a 20°C)",
@@ -493,15 +529,17 @@
     "descripcion": "Pack de 6 rollos de cinta adhesiva de polipropileno para cerrado seguro de cajas de cartón corrugado y paquetes de exportación.",
     "categoria": "adhesivos",
     "marca": "3M",
-    "precio": 42.00,
-    "precioMayorista": 34.00,
+    "precio": 42,
+    "precioMayorista": 34,
     "precioAnterior": null,
     "stock": 90,
     "imagenes": [
-      "https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=600&q=80"
+      "/products/cinta%20embalaje.jpg"
     ],
     "destacado": false,
-    "etiquetas": ["mas-vendido"],
+    "etiquetas": [
+      "mas-vendido"
+    ],
     "especificaciones": {
       "Medidas por rollo": "48 mm x 100 metros",
       "Pack": "6 rollos empaquetados",
@@ -515,12 +553,12 @@
     "descripcion": "Sellador monocomponente con fungicidas especiales para baños, cocinas, tinas y cabinas de ducha. Evita la formación de moho y hongos negros.",
     "categoria": "adhesivos",
     "marca": "Sika",
-    "precio": 19.50,
-    "precioMayorista": 15.20,
+    "precio": 19.5,
+    "precioMayorista": 15.2,
     "precioAnterior": null,
     "stock": 130,
     "imagenes": [
-      "https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=600&q=80"
+      "/products/silicona%20aceitica%20antihongos.jpg"
     ],
     "destacado": false,
     "etiquetas": [],
@@ -537,15 +575,19 @@
     "descripcion": "Pack de 10 cuadernos espiralados con hojas bond de 75g y carátula plastificada resistente al agua. Cuadrícula nítida de 5 mm.",
     "categoria": "escolar",
     "marca": "Artesco",
-    "precio": 45.00,
-    "precioMayorista": 36.00,
-    "precioAnterior": 55.00,
+    "precio": 45,
+    "precioMayorista": 36,
+    "precioAnterior": 55,
     "stock": 150,
     "imagenes": [
-      "https://images.unsplash.com/photo-1456735190829-bb75030ef758?auto=format&fit=crop&w=600&q=80"
+      "/products/cuaderno%20espiral%20artesco.webp"
     ],
     "destacado": true,
-    "etiquetas": ["destacado", "oferta", "mas-vendido"],
+    "etiquetas": [
+      "destacado",
+      "oferta",
+      "mas-vendido"
+    ],
     "especificaciones": {
       "Formato": "A4 Universitario (100 hojas c/u)",
       "Tipo de Hoja": "Bond 75 g/m² Cuadriculado",
@@ -560,15 +602,17 @@
     "descripcion": "Estuche con 24 plumones de punta de fibra indeformable. Tinta no tóxica y fácilmente lavable de manos y prendas de vestir.",
     "categoria": "escolar",
     "marca": "Artesco",
-    "precio": 18.00,
-    "precioMayorista": 13.90,
+    "precio": 18,
+    "precioMayorista": 13.9,
     "precioAnterior": null,
     "stock": 210,
     "imagenes": [
-      "https://images.unsplash.com/photo-1456735190829-bb75030ef758?auto=format&fit=crop&w=600&q=80"
+      "/products/plumones%20delgados%20artesco.jpg"
     ],
     "destacado": false,
-    "etiquetas": ["nuevo"],
+    "etiquetas": [
+      "nuevo"
+    ],
     "especificaciones": {
       "Colores": "24 tonos vibrantes",
       "Punta": "Fina cónica 2.0 mm",
@@ -582,15 +626,17 @@
     "descripcion": "Caja mayorista de pegamento adhesivo en barra para papel, cartón y fotografías. Aplicación uniforme, secado rápido y libre de solventes.",
     "categoria": "escolar",
     "marca": "Artesco",
-    "precio": 38.00,
-    "precioMayorista": 29.50,
+    "precio": 38,
+    "precioMayorista": 29.5,
     "precioAnterior": null,
     "stock": 180,
     "imagenes": [
-      "https://images.unsplash.com/photo-1456735190829-bb75030ef758?auto=format&fit=crop&w=600&q=80"
+      "/products/goma%20en%20barra%20artesco.jpg"
     ],
     "destacado": false,
-    "etiquetas": ["mas-vendido"],
+    "etiquetas": [
+      "mas-vendido"
+    ],
     "especificaciones": {
       "Peso individual": "40 gramos",
       "Contenido caja": "12 barras adhesivas",
@@ -604,12 +650,12 @@
     "descripcion": "Set escolar completo de témperas solubles en agua con pigmentos de alta intensidad y cobertura uniforme. Incluye pincel cerda suave.",
     "categoria": "escolar",
     "marca": "Artesco",
-    "precio": 14.50,
-    "precioMayorista": 10.80,
+    "precio": 14.5,
+    "precioMayorista": 10.8,
     "precioAnterior": null,
     "stock": 140,
     "imagenes": [
-      "https://images.unsplash.com/photo-1456735190829-bb75030ef758?auto=format&fit=crop&w=600&q=80"
+      "/products/temperas%20artesco.jpg"
     ],
     "destacado": false,
     "etiquetas": [],
@@ -626,12 +672,12 @@
     "descripcion": "Pistola eléctrica para barras de silicona gruesas de 1/2 pulgada. Calentador cerámico PTC para flujo constante de adhesivo termofusible.",
     "categoria": "adhesivos",
     "marca": "Truper",
-    "precio": 34.00,
-    "precioMayorista": 27.50,
+    "precio": 34,
+    "precioMayorista": 27.5,
     "precioAnterior": null,
     "stock": 0,
     "imagenes": [
-      "https://images.unsplash.com/photo-1581783342308-f792dbdd27c5?auto=format&fit=crop&w=600&q=80"
+      "/products/pistola%20de%20silicona.jpg"
     ],
     "destacado": false,
     "etiquetas": [],
@@ -649,15 +695,19 @@
     "descripcion": "Gafas de protección ocular ultralivianas con recubrimiento Scotchgard antiempañante y antirrayadura. Filtran el 99.9% de los rayos UV.",
     "categoria": "seguridad",
     "marca": "3M",
-    "precio": 22.00,
-    "precioMayorista": 16.50,
-    "precioAnterior": 28.00,
+    "precio": 22,
+    "precioMayorista": 16.5,
+    "precioAnterior": 28,
     "stock": 160,
     "imagenes": [
-      "https://images.unsplash.com/photo-1578873375969-d652758156cf?auto=format&fit=crop&w=600&q=80"
+      "/products/lente%20de%20seguridad%203m.jpg"
     ],
     "destacado": true,
-    "etiquetas": ["destacado", "oferta", "mas-vendido"],
+    "etiquetas": [
+      "destacado",
+      "oferta",
+      "mas-vendido"
+    ],
     "especificaciones": {
       "Norma": "ANSI Z87.1-2015 / CSA Z94.3",
       "Recubrimiento": "3M Scotchgard Anti-Fog",
@@ -672,15 +722,17 @@
     "descripcion": "Mascarilla desechable con certificación N95 de NIOSH para protección contra partículas sólidas y líquidas sin aceite. Clip nasal ajustable con espuma.",
     "categoria": "seguridad",
     "marca": "3M",
-    "precio": 85.00,
-    "precioMayorista": 69.00,
+    "precio": 85,
+    "precioMayorista": 69,
     "precioAnterior": null,
     "stock": 90,
     "imagenes": [
-      "https://images.unsplash.com/photo-1578873375969-d652758156cf?auto=format&fit=crop&w=600&q=80"
+      "/products/respirador%203m.jpg"
     ],
     "destacado": false,
-    "etiquetas": ["mas-vendido"],
+    "etiquetas": [
+      "mas-vendido"
+    ],
     "especificaciones": {
       "Certificación": "NIOSH N95 (95% de eficiencia)",
       "Presentación": "Caja sellada de 20 mascarillas",
@@ -694,15 +746,17 @@
     "descripcion": "Casco dieléctrico de polietileno de alta densidad (HDPE) con suspensión de 4 puntos de ajuste tipo matraca. Ranuras universales para orejeras.",
     "categoria": "seguridad",
     "marca": "Truper",
-    "precio": 24.00,
-    "precioMayorista": 18.50,
+    "precio": 24,
+    "precioMayorista": 18.5,
     "precioAnterior": null,
     "stock": 115,
     "imagenes": [
-      "https://images.unsplash.com/photo-1578873375969-d652758156cf?auto=format&fit=crop&w=600&q=80"
+      "/products/casco%20de%20seguridasd.jpg"
     ],
     "destacado": false,
-    "etiquetas": ["nuevo"],
+    "etiquetas": [
+      "nuevo"
+    ],
     "especificaciones": {
       "Norma": "ANSI/ISEA Z89.1 Clase E, G y C",
       "Suspensión": "Ajuste tipo rachet/matraca de 4 puntos",
@@ -716,12 +770,12 @@
     "descripcion": "Guantes resistentes a solventes, ácidos, grasas e hidrocarburos. Interior flocado en algodón para mayor confort y absorción de sudor.",
     "categoria": "seguridad",
     "marca": "3M",
-    "precio": 19.90,
-    "precioMayorista": 15.00,
+    "precio": 19.9,
+    "precioMayorista": 15,
     "precioAnterior": null,
     "stock": 130,
     "imagenes": [
-      "https://images.unsplash.com/photo-1578873375969-d652758156cf?auto=format&fit=crop&w=600&q=80"
+      "/products/guantes%20de%20nitrilo%203m.jpg"
     ],
     "destacado": false,
     "etiquetas": [],
@@ -738,12 +792,12 @@
     "descripcion": "Juego de marcador de línea con cordel de algodón de alta resistencia de 30 metros, frasco de tiza en polvo azul y nivel de línea.",
     "categoria": "ferreteria",
     "marca": "Stanley",
-    "precio": 26.50,
-    "precioMayorista": 20.00,
+    "precio": 26.5,
+    "precioMayorista": 20,
     "precioAnterior": null,
     "stock": 48,
     "imagenes": [
-      "https://images.unsplash.com/photo-1508873535684-277a3cbcc4e8?auto=format&fit=crop&w=600&q=80"
+      "/products/tiralineas%20con%20tiza%20100g.jpg"
     ],
     "destacado": false,
     "etiquetas": [],
@@ -760,12 +814,12 @@
     "descripcion": "Cable concéntrico de cobre para acometidas aéreas monofásicas desde la red de distribución eléctrica hacia el medidor domiciliario.",
     "categoria": "electricos",
     "marca": "Indeco",
-    "precio": 7.80,
-    "precioMayorista": 6.40,
+    "precio": 7.8,
+    "precioMayorista": 6.4,
     "precioAnterior": null,
     "stock": 500,
     "imagenes": [
-      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b6?auto=format&fit=crop&w=600&q=80"
+      "/products/cable%20concentrico%20%20indeco.jpg"
     ],
     "destacado": false,
     "etiquetas": [],
@@ -782,12 +836,12 @@
     "descripcion": "Borrador de miga de pan suave que no rasga el papel ni deja manchas oscuras. Ideal para dibujo técnico y uso escolar intensivo.",
     "categoria": "escolar",
     "marca": "Artesco",
-    "precio": 22.00,
-    "precioMayorista": 17.50,
+    "precio": 22,
+    "precioMayorista": 17.5,
     "precioAnterior": null,
     "stock": 170,
     "imagenes": [
-      "/products/imagen-inexistente-placeholder-test.jpg"
+      "/products/borrador%20blanco%20artesco.jpg"
     ],
     "destacado": false,
     "etiquetas": [],
@@ -804,15 +858,17 @@
     "descripcion": "Mortero bicomponente modificado con polímeros para impermeabilización de cisternas de agua potable, piscinas, sótanos y cimientos.",
     "categoria": "adhesivos",
     "marca": "Sika",
-    "precio": 88.00,
-    "precioMayorista": 74.00,
-    "precioAnterior": 99.00,
+    "precio": 88,
+    "precioMayorista": 74,
+    "precioAnterior": 99,
     "stock": 35,
     "imagenes": [
-      "https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=600&q=80"
+      "/products/impermealizante%20sika.jpg"
     ],
     "destacado": false,
-    "etiquetas": ["oferta"],
+    "etiquetas": [
+      "oferta"
+    ],
     "especificaciones": {
       "Presentación": "Juego 25 kg (Parte A líquida 5kg + Parte B polvo 20kg)",
       "Apto para agua potable": "Sí, no tóxico",
@@ -826,15 +882,17 @@
     "descripcion": "Tapones de elastómero termoplástico con 3 aletas cónicas de sellado y cordón de poliéster para colgar al cuello.",
     "categoria": "seguridad",
     "marca": "3M",
-    "precio": 65.00,
-    "precioMayorista": 52.00,
+    "precio": 65,
+    "precioMayorista": 52,
     "precioAnterior": null,
     "stock": 80,
     "imagenes": [
-      "https://images.unsplash.com/photo-1578873375969-d652758156cf?auto=format&fit=crop&w=600&q=80"
+      "/products/tapones%20auditivos%203m.jpg"
     ],
     "destacado": false,
-    "etiquetas": ["mas-vendido"],
+    "etiquetas": [
+      "mas-vendido"
+    ],
     "especificaciones": {
       "Atenuación NRR": "24 dB",
       "Norma": "ANSI S3.19-1974",
@@ -848,15 +906,17 @@
     "descripcion": "Proyector LED compacto de alta eficiencia para iluminación de fachadas, jardines, carteles publicitarios y estacionamientos.",
     "categoria": "iluminacion",
     "marca": "Philips",
-    "precio": 89.00,
-    "precioMayorista": 72.00,
+    "precio": 89,
+    "precioMayorista": 72,
     "precioAnterior": null,
     "stock": 65,
     "imagenes": [
-      "https://images.unsplash.com/photo-1565814636199-ae8133055c1c?auto=format&fit=crop&w=600&q=80"
+      "/products/reflector%20led.jpg"
     ],
     "destacado": false,
-    "etiquetas": ["nuevo"],
+    "etiquetas": [
+      "nuevo"
+    ],
     "especificaciones": {
       "Potencia": "100W",
       "Flujo": "9,000 lúmenes",
@@ -871,12 +931,12 @@
     "descripcion": "Tijera forjada en cromo molibdeno con filos dentados para cortar láminas de acero laminado en frío hasta calibre 18 (1.2 mm).",
     "categoria": "ferreteria",
     "marca": "Stanley",
-    "precio": 42.00,
-    "precioMayorista": 33.50,
+    "precio": 42,
+    "precioMayorista": 33.5,
     "precioAnterior": null,
     "stock": 55,
     "imagenes": [
-      "https://images.unsplash.com/photo-1581783342308-f792dbdd27c5?auto=format&fit=crop&w=600&q=80"
+      "/products/tijera%20de%20aviacion%20corte%20recto%2010pg.jpg"
     ],
     "destacado": false,
     "etiquetas": [],
@@ -893,15 +953,17 @@
     "descripcion": "Pack de 12 tijeras escolares seguras con hoja de acero inoxidable graduada en centímetros y punta roma para niños de inicial y primaria.",
     "categoria": "escolar",
     "marca": "Artesco",
-    "precio": 28.00,
-    "precioMayorista": 21.00,
+    "precio": 28,
+    "precioMayorista": 21,
     "precioAnterior": null,
     "stock": 190,
     "imagenes": [
-      "https://images.unsplash.com/photo-1456735190829-bb75030ef758?auto=format&fit=crop&w=600&q=80"
+      "/products/tijeras%20escolar.webp"
     ],
     "destacado": false,
-    "etiquetas": ["mas-vendido"],
+    "etiquetas": [
+      "mas-vendido"
+    ],
     "especificaciones": {
       "Largo": "5 pulgadas (13 cm)",
       "Punta": "Roma de seguridad",
@@ -915,12 +977,12 @@
     "descripcion": "Pack de 10 tiras de canaleta plástica de superficie con cinta autoadhesiva de doble contacto de alta fijación para canalización de cables.",
     "categoria": "electricos",
     "marca": "Bticino",
-    "precio": 49.00,
-    "precioMayorista": 39.00,
+    "precio": 49,
+    "precioMayorista": 39,
     "precioAnterior": null,
     "stock": 75,
     "imagenes": [
-      "https://images.unsplash.com/photo-1544724569-5f546fd6f2b6?auto=format&fit=crop&w=600&q=80"
+      "/products/canaleta%20blanca%20con%20adhesivo.jpg"
     ],
     "destacado": false,
     "etiquetas": [],
@@ -937,15 +999,18 @@
     "descripcion": "Arnés ergonómico para trabajos en altura y detención de caídas. 1 anillo dorsal, 1 esternal y 2 laterales de posicionamiento con indicador de impacto.",
     "categoria": "seguridad",
     "marca": "3M",
-    "precio": 235.00,
-    "precioMayorista": 198.00,
-    "precioAnterior": 280.00,
+    "precio": 235,
+    "precioMayorista": 198,
+    "precioAnterior": 280,
     "stock": 22,
     "imagenes": [
-      "https://images.unsplash.com/photo-1578873375969-d652758156cf?auto=format&fit=crop&w=600&q=80"
+      "/products/arnes%20de%20seguridad%203m.jpg"
     ],
     "destacado": true,
-    "etiquetas": ["destacado", "oferta"],
+    "etiquetas": [
+      "destacado",
+      "oferta"
+    ],
     "especificaciones": {
       "Norma": "ANSI Z359.11 / OSHA 1926.502",
       "Capacidad": "Hasta 140 kg (usuario + herramientas)",

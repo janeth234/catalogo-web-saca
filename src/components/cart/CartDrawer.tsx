@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
-import { X, ShoppingBag, MessageCircle, Trash2, ArrowRight } from 'lucide-react';
+import { X, ShoppingBag, Trash2, ArrowRight, ShieldCheck } from 'lucide-react';
 import { useCart } from '../../context/CartContext';
 import { CartItemRow } from './CartItemRow';
 import { formatPrice } from '../../utils/formatters';
+import { WhatsAppIcon } from '../common/WhatsAppIcon';
 
 export const CartDrawer: React.FC = () => {
   const {
@@ -48,31 +49,36 @@ export const CartDrawer: React.FC = () => {
 
       {/* Drawer Panel */}
       <div
+        className="cart-drawer-panel"
         style={{
           position: 'relative',
           width: '100%',
-          maxWidth: '420px',
+          maxWidth: '480px',
           height: '100%',
           backgroundColor: 'var(--color-surface)',
           display: 'flex',
           flexDirection: 'column',
           boxShadow: 'var(--shadow-xl)',
           zIndex: 1,
+          borderRadius: '18px 0 0 18px',
+          overflow: 'hidden',
         }}
       >
         {/* Header */}
         <div
+          className="cart-drawer-header"
           style={{
-            padding: 'var(--space-4) var(--space-6)',
+            padding: 'var(--space-5) var(--space-6)',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'space-between',
-            borderBottom: '1px solid var(--color-border)',
+            background: 'linear-gradient(135deg, var(--color-secondary), var(--color-primary))',
+            color: '#FFFFFF',
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-2)' }}>
-            <ShoppingBag size={20} color="var(--color-primary)" />
-            <h3 style={{ fontSize: 'var(--font-size-base)', margin: 0 }}>
+            <ShoppingBag size={22} color="#FFFFFF" />
+            <h3 style={{ color: '#FFFFFF', fontSize: 'var(--font-size-base)', margin: 0 }}>
               Lista de Cotización ({totalItems})
             </h3>
           </div>
@@ -82,7 +88,8 @@ export const CartDrawer: React.FC = () => {
             style={{
               padding: 'var(--space-1)',
               borderRadius: 'var(--radius-sm)',
-              color: 'var(--color-text-muted)',
+              color: '#FFFFFF',
+              backgroundColor: 'rgba(255,255,255,.12)',
             }}
           >
             <X size={20} />
@@ -90,7 +97,7 @@ export const CartDrawer: React.FC = () => {
         </div>
 
         {/* Content */}
-        <div style={{ flex: 1, overflowY: 'auto', padding: '0 var(--space-6)' }}>
+        <div className="cart-drawer-content" style={{ flex: 1, overflowY: 'auto', padding: 'var(--space-3) var(--space-6)', backgroundColor: 'var(--color-bg)' }}>
           {items.length === 0 ? (
             <div
               style={{
@@ -157,15 +164,32 @@ export const CartDrawer: React.FC = () => {
         {/* Footer with Subtotal and WhatsApp Action */}
         {items.length > 0 && (
           <div
+            className="cart-drawer-footer"
             style={{
               padding: 'var(--space-4) var(--space-6)',
               borderTop: '1px solid var(--color-border)',
-              backgroundColor: 'var(--color-bg)',
+              backgroundColor: 'var(--color-surface)',
               display: 'flex',
               flexDirection: 'column',
               gap: 'var(--space-3)',
             }}
           >
+            <div
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                gap: 8,
+                padding: '8px 10px',
+                borderRadius: 'var(--radius-md)',
+                backgroundColor: 'rgba(37, 211, 102, .1)',
+                color: 'var(--color-text)',
+                fontSize: 11,
+              }}
+            >
+              <ShieldCheck size={16} color="var(--color-whatsapp)" />
+              Tu solicitud se abrirá de forma segura en WhatsApp.
+            </div>
+
             {/* Input nombre cliente opcional */}
             <div>
               <label style={{ fontSize: '11px', color: 'var(--color-text-muted)', display: 'block', marginBottom: '2px' }}>
@@ -181,7 +205,7 @@ export const CartDrawer: React.FC = () => {
             </div>
 
             {/* Subtotal */}
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '10px 12px', borderRadius: 'var(--radius-md)', backgroundColor: 'var(--color-bg)' }}>
               <span style={{ fontSize: 'var(--font-size-sm)', fontWeight: 600 }}>Total Estimado:</span>
               <span
                 style={{
@@ -204,11 +228,39 @@ export const CartDrawer: React.FC = () => {
               className="btn btn-whatsapp"
               style={{ width: '100%', padding: 'var(--space-3)' }}
             >
-              <MessageCircle size={20} />
+              <WhatsAppIcon size={21} />
               Enviar Cotización por WhatsApp
             </button>
           </div>
         )}
+
+        <style>{`
+          @media (max-width: 600px) {
+            .cart-drawer-panel {
+              max-width: none !important;
+              border-radius: 0 !important;
+            }
+            .cart-drawer-header {
+              padding: 14px 16px !important;
+            }
+            .cart-drawer-content {
+              padding: 10px 12px !important;
+            }
+            .cart-drawer-footer {
+              padding: 12px 14px !important;
+              gap: 9px !important;
+            }
+            .cart-drawer-footer .btn {
+              min-height: 44px;
+            }
+          }
+
+          @media (max-height: 700px) {
+            .cart-drawer-footer p {
+              display: none;
+            }
+          }
+        `}</style>
       </div>
     </div>
   );

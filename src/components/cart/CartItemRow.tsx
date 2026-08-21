@@ -26,8 +26,12 @@ export const CartItemRow: React.FC<CartItemRowProps> = ({
         display: 'flex',
         alignItems: 'center',
         gap: 'var(--space-3)',
-        padding: 'var(--space-3) 0',
-        borderBottom: '1px solid var(--color-border)',
+        padding: 'var(--space-3)',
+        marginBottom: 'var(--space-2)',
+        border: '1px solid var(--color-border)',
+        borderRadius: 'var(--radius-md)',
+        backgroundColor: 'var(--color-surface)',
+        boxShadow: 'var(--shadow-sm)',
       }}
     >
       {/* Thumbnail */}

@@ -33,7 +33,7 @@ const SLIDES: Slide[] = [
     title: 'Iluminación LED e Industrial de Alta Eficiencia',
     subtitle: 'REFLECTORES • PANELES • HIGHBAY',
     description: 'Soluciones completas de iluminación LED para obras, almacenes logísticos, industrias y oficinas comerciales con cotización instantánea.',
-    image: '/banners/iluninacion.png',
+    image: '/banners/iluminacion.png',
     primaryLink: '/catalogo?cat=iluminacion',
     primaryText: 'Ver Iluminación LED',
   },
@@ -95,7 +95,7 @@ export const HeroCarousel: React.FC = () => {
         backgroundColor: 'var(--color-secondary)',
         color: '#FFFFFF',
         overflow: 'hidden',
-        minHeight: '590px',
+        minHeight: 'clamp(760px, calc(50vw + 260px), 1000px)',
         display: 'flex',
         alignItems: 'center',
       }}
@@ -104,10 +104,15 @@ export const HeroCarousel: React.FC = () => {
       <div
         style={{
           position: 'absolute',
-          inset: 0,
+          top: 0,
+          right: 0,
+          bottom: '260px',
+          left: 0,
           backgroundImage: `url("${slide.image}")`,
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
+          backgroundSize: 'contain',
+          backgroundPosition: 'center top',
+          backgroundRepeat: 'no-repeat',
+          backgroundColor: '#07182c',
           transition: 'background-image 0.5s ease-in-out',
         }}
       />
@@ -117,31 +122,59 @@ export const HeroCarousel: React.FC = () => {
         style={{
           position: 'absolute',
           right: 0,
-          bottom: '146px',
+          bottom: '140px',
           left: 0,
           zIndex: 2,
           display: 'flex',
-          justifyContent: 'center',
+          flexDirection: 'row',
+          flexWrap: 'wrap',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: '14px',
           padding: '0 var(--space-4)',
         }}
       >
-        <span style={{ position: 'absolute', width: 1, height: 1, overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>
-          {slide.title}. {slide.description}
-        </span>
+        <div
+          style={{
+            flex: '1 1 460px',
+            maxWidth: '680px',
+            padding: '8px 18px',
+            color: '#FFFFFF',
+            textAlign: 'left',
+          }}
+        >
+          <h1
+            style={{
+              color: '#FFFFFF',
+              fontSize: 'clamp(1.05rem, 2.2vw, 1.45rem)',
+              lineHeight: 1.25,
+              marginBottom: '4px',
+            }}
+          >
+            {slide.title}
+          </h1>
+          <p
+            style={{
+              color: 'rgba(255, 255, 255, 0.88)',
+              fontSize: 'clamp(0.75rem, 1.3vw, 0.9rem)',
+              lineHeight: 1.45,
+              margin: 0,
+            }}
+          >
+            {slide.description}
+          </p>
+        </div>
         <div
           style={{
             display: 'flex',
+            flex: '0 1 auto',
             gap: 'var(--space-3)',
             flexWrap: 'wrap',
-            justifyContent: 'center',
-            padding: '10px',
-            borderRadius: 'var(--radius-full)',
-            backgroundColor: 'rgba(255, 255, 255, 0.9)',
-            boxShadow: '0 6px 20px rgba(0, 0, 0, 0.18)',
-            backdropFilter: 'blur(8px)',
+            justifyContent: 'flex-end',
+            padding: '2px 10px',
           }}
         >
-            <Link to={slide.primaryLink} className="btn btn-primary btn-lg">
+            <Link to={slide.primaryLink} className="btn btn-primary btn-sm">
               {slide.primaryText}
               <ArrowRight size={18} />
             </Link>
@@ -149,7 +182,7 @@ export const HeroCarousel: React.FC = () => {
               href={getGeneralWhatsAppUrl()}
               target="_blank"
               rel="noreferrer"
-              className="btn btn-whatsapp btn-lg"
+              className="btn btn-whatsapp btn-sm"
             >
               <WhatsAppIcon size={18} />
               Cotizar por WhatsApp
