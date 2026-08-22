@@ -3,21 +3,23 @@ import { Link } from 'react-router-dom';
 
 interface BrandItem {
   name: string;
-  color: string;
-  background?: string;
+  logo: string;
 }
 
 const BRANDS: BrandItem[] = [
-  { name: 'STANLEY', color: '#111111', background: '#FFD100' },
-  { name: 'TRUPER', color: '#F36F21' },
-  { name: 'PHILIPS', color: '#0068B5' },
-  { name: 'INDECO', color: '#0089CF' },
-  { name: 'BTICINO', color: '#E30613' },
-  { name: '3M', color: '#ED1C24' },
-  { name: 'SIKA', color: '#D71920', background: '#FFD500' },
-  { name: 'ARTESCO', color: '#E31E24' },
-  { name: 'LEDVANCE', color: '#F15A24' },
-  { name: 'SCHNEIDER', color: '#3DCD58' },
+  { name: '3M', logo: '/brand/3m%20logo.png' },
+  { name: 'BTicino', logo: '/brand/bticino%20logo.png' },
+  { name: 'Philips', logo: '/brand/philips-transparent.png' },
+  { name: 'Truper', logo: '/brand/truper-transparent.png' },
+  { name: 'Indeco', logo: '/brand/indeco%20logo.png' },
+  { name: 'Artesco', logo: '/brand/artesco-transparent.png' },
+  {
+    name: 'Stanley',
+    logo: '/brand/png-transparent-stanley-black-decker-stanley-hand-tools-logo-heavy-machinery-others-miscellaneous-company-label-thumbnail.png',
+  },
+  { name: 'Scotch', logo: '/brand/scotch%20logo.png' },
+  { name: 'Sika', logo: '/brand/sika%20logo.png' },
+  { name: 'Total', logo: '/brand/total%20logo.png' },
 ];
 
 export const BrandStrip: React.FC = () => {
@@ -41,12 +43,7 @@ export const BrandStrip: React.FC = () => {
               tabIndex={index >= BRANDS.length ? -1 : 0}
               title={`Ver productos ${brand.name}`}
             >
-              <span
-                className="brand-wordmark"
-                style={{ color: brand.color, backgroundColor: brand.background ?? 'transparent' }}
-              >
-                {brand.name}
-              </span>
+              <img className="brand-logo" src={brand.logo} alt={brand.name} loading="lazy" />
             </Link>
           ))}
         </div>
@@ -80,19 +77,16 @@ export const BrandStrip: React.FC = () => {
         .brand-card {
           display: flex; align-items: center; justify-content: center;
           width: 165px; height: 62px; padding: 10px;
-          background: #fff; border: 1px solid #ececec;
-          text-decoration: none; box-shadow: 0 3px 12px rgba(17, 35, 62, .05);
-          transition: transform .2s ease, box-shadow .2s ease;
+          background: transparent; border: 0;
+          text-decoration: none;
+          transition: transform .2s ease;
         }
         .brand-card:hover {
-          transform: translateY(-4px); box-shadow: 0 8px 20px rgba(17, 35, 62, .12);
+          transform: translateY(-4px);
         }
-        .brand-wordmark {
-          display: inline-flex; align-items: center; justify-content: center;
-          max-width: 100%; padding: 4px 9px; border-radius: 3px;
-          font-family: var(--font-heading); font-size: 19px;
-          font-weight: 800; line-height: 1; white-space: nowrap;
-          letter-spacing: -1px;
+        .brand-logo {
+          display: block; width: 100%; height: 100%;
+          object-fit: contain;
         }
         .brands-viewport:hover .brands-track { animation-play-state: paused; }
         @keyframes brands-infinite-scroll {
@@ -104,7 +98,6 @@ export const BrandStrip: React.FC = () => {
           .brands-heading { margin-bottom: 7px; }
           .brands-track { gap: 14px; animation-duration: 22s; }
           .brand-card { width: 130px; height: 52px; padding: 8px; }
-          .brand-wordmark { font-size: 16px; }
         }
         @media (prefers-reduced-motion: reduce) {
           .brands-track { animation: none; }
